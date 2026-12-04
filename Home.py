@@ -7,12 +7,12 @@ st.set_page_config(layout="wide")
 markdown = """
 Web App for the Skiba package
 ========================
-<https://github.com/taraskiba/streamlit-skiba>
+<https://github.com/taraskiba/streamlit-forestspot>
 """
 
 st.sidebar.title("About")
 st.sidebar.info(markdown)
-logo = "https://github.com/taraskiba/skiba/blob/a98750c413bd869324c551e7910886b0cd2d2d77/docs/files/logo.png?raw=true"
+logo = "https://github.com/taraskiba/forestspot/blob/main/docs/files/logo.png?raw=true"
 st.sidebar.image(logo)
 
 # Customize page title

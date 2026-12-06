@@ -95,14 +95,14 @@ st.set_page_config(page_title='Extract GEE Data from Coordinates', layout='wide'
 
 # Customize the sidebar
 markdown = """
-Web App for the Skiba package
+Web App for the _forestspot_ package
 ========================
-<https://github.com/taraskiba/streamlit-skiba>
+<https://github.com/taraskiba/streamlit-forestspot>
 """
 
 st.sidebar.title("About")
 st.sidebar.info(markdown)
-logo = "https://github.com/taraskiba/skiba/blob/a98750c413bd869324c551e7910886b0cd2d2d77/docs/files/logo.png?raw=true"
+logo = "https://github.com/taraskiba/forestspot/blob/main/docs/files/logo.png?raw=true"
 st.sidebar.image(logo)
 
 st.title("Buffer Coordinates to *n* Obfuscated Points")
@@ -146,7 +146,7 @@ with col2:
                 | longitude       | log, long, longitude, x, LON, Longitude, Long, X  |
                 | plot ID         | id, ID, plot_ID, plot_id, plotID, plotId          |
 
-                [Example file](https://raw.githubusercontent.com/taraskiba/streamlit-skiba/refs/heads/main/sample_data/coordinate-point-formatting.csv)
+                [Example file](https://raw.githubusercontent.com/taraskiba/streamlit-forestspot/refs/heads/main/sample_data/coordinate-point-formatting.csv)
                 """
     st.markdown(markdown)
 # Second row

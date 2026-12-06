@@ -5,7 +5,7 @@ st.set_page_config(layout="wide")
 
 # Customize the sidebar
 markdown = """
-Web App for the forestspot package
+Web App for the _forestspot_ package
 ========================
 <https://github.com/taraskiba/streamlit-forestspot>
 """
